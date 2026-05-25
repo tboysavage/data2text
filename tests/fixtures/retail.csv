@@ -1,0 +1,5 @@
+order_id,order_date,customer_segment,revenue,order_count,churn_score,actual_churn,feedback
+1001,2024-01-01,Enterprise,120.50,3,0.72,1,"Customer renewed the annual agreement after expansion discussions."
+1002,2024-01-02,SMB,80.00,1,0.20,0,"Customer requested a discount and delayed the purchase decision."
+1003,2024-01-03,Enterprise,150.25,4,0.64,1,"Customer expanded seats and asked for additional onboarding support."
+1004,2024-01-04,Midmarket,95.00,2,0.35,0,"Customer completed the order with no material objections."
